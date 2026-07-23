@@ -1,0 +1,192 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+
+background:linear-gradient(-45deg,#ff66cc,#87CEFA,#ff99dd,#66ccff);
+background-size:400% 400%;
+animation:bg 8s infinite;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0 50%;}
+
+}
+
+header{
+
+padding:25px;
+text-align:center;
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(10px);
+
+}
+
+header h1{
+
+font-size:50px;
+color:white;
+text-shadow:
+0 0 10px hotpink,
+0 0 20px deeppink,
+0 0 40px white;
+
+animation:blink 1s infinite;
+
+}
+
+@keyframes blink{
+
+50%{opacity:.5;}
+
+}
+
+.sparkles{
+
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+
+}
+
+.sparkles span{
+
+position:absolute;
+font-size:30px;
+animation:spark 5s linear infinite;
+
+}
+
+.sparkles span:nth-child(1){left:5%;}
+.sparkles span:nth-child(2){left:25%;animation-delay:1s;}
+.sparkles span:nth-child(3){left:45%;animation-delay:2s;}
+.sparkles span:nth-child(4){left:65%;animation-delay:3s;}
+.sparkles span:nth-child(5){left:85%;animation-delay:4s;}
+
+@keyframes spark{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+
+}
+
+.container{
+
+display:flex;
+padding:20px;
+gap:20px;
+
+}
+
+.products{
+
+width:70%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+
+}
+
+.card{
+
+background:white;
+padding:15px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 20px hotpink;
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card img{
+
+width:180px;
+height:180px;
+border-radius:15px;
+object-fit:cover;
+
+}
+
+.card h2{
+
+margin:10px;
+color:deeppink;
+
+}
+
+.card p{
+
+font-size:22px;
+font-weight:bold;
+
+}
+
+button{
+
+padding:10px 25px;
+background:deeppink;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:18px;
+
+}
+
+.bill{
+
+width:30%;
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 0 20px hotpink;
+height:fit-content;
+
+}
+
+.bill table{
+
+width:100%;
+margin-top:15px;
+
+}
+
+.bill td,.bill th{
+
+padding:10px;
+border-bottom:1px solid pink;
+
+}
+
+.bill button{
+
+width:100%;
+margin-top:20px;
+
+}
